@@ -17,3 +17,5 @@ Things we would like TestRIG to do better:
 * The test for all extensions should have a preamble that combines the preambles for all of the extensions being tested. In particular, it should initialize floating point registers if F or D are under test.
 
 * The disassembly of the opcode that TestRig puts in a comment in the test case should use the correct names for the registers (x1 or f1, not r1)
+
+* The TestRIG memory map should include "uncached" memory with some defined peripheral-like behaviour
