@@ -6,7 +6,7 @@ Things we would like TestRIG to do better:
 
 * Always check xCAUSE for traps.
 
-* Check writes to floating point registers (i.e. implement the floating point extension to RVFI that's already been defined by Wolf).
+* Check writes to floating point registers (i.e. implement the floating point extension to RVFI that's already been [defined by Wolf](https://github.com/SymbioticEDA/riscv-formal/blob/master/docs/rvfi.md)).
 
 * Generate compressed instructions (extension C). This isn't just about adding extra instructions; some additional plumbing may be needed to feed 16-bit instructions into the system under test.
 
