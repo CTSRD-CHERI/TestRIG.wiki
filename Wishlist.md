@@ -19,3 +19,5 @@ Things we would like TestRIG to do better:
 * The disassembly of the opcode that TestRig puts in a comment in the test case should use the correct names for the registers (x1 or f1, not r1)
 
 * The TestRIG memory map should include "uncached" memory with some defined peripheral-like behaviour
+
+* Have a "noshrink" directive when saving a trace to a file
