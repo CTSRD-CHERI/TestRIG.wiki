@@ -21,3 +21,5 @@ Things we would like TestRIG to do better:
 * The TestRIG memory map should include "uncached" memory with some defined peripheral-like behaviour
 
 * Have a "noshrink" directive when saving a trace to a file
+
+* possibly have a richer TestRIG save format that that would include the DII sequence, possible initialisation data, possible expected RVFI trace (allowing for standalone run of implementation without run of oracle), the expected [RISC-V configuration](https://github.com/riscv/riscv-config)
