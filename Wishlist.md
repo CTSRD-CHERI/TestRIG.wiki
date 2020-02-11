@@ -23,3 +23,5 @@ Things we would like TestRIG to do better:
 * Have a "noshrink" directive when saving a trace to a file
 
 * possibly have a richer TestRIG save format that that would include the DII sequence, possible initialisation data, possible expected RVFI trace (allowing for standalone run of implementation without run of oracle), the expected [RISC-V configuration](https://github.com/riscv/riscv-config)
+
+* ShowS style Template concatenation for performance
